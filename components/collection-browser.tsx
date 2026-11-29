@@ -3,13 +3,28 @@
 import { useState } from 'react'
 import Link from 'next/link'
 import { GalleryCard } from '@/components/gallery-card'
-import { galleryProducts, visibleGalleryCategories, type Inventory } from '@/lib/inventory'
+import { galleryCategory, galleryProducts, visibleGalleryCategories, type Product, type Inventory } from '@/lib/inventory'
+
+function shopPriority(product: Product) {
+  if (product.id === 'toxic-trauma-bond') return -1
+  const name = [product.productType, product.name].join(' ')
+  const group = galleryCategory(product)
+  if (group === 'matching-sets') return 3
+  if (/\bjackets?\b/i.test(name)) return 0
+  if (/\bhoodies?\b/i.test(name)) return 1
+  if (/\b(denim|jeans|capris)\b/i.test(name)) return 2
+  if (group === 'women' || /wom[ae]n/i.test(product.collection ?? '')) return 4
+  if (/\b(tees?|t-shirts?)\b/i.test(name)) return 6
+  if (/\b(hats?|trucker|beanies?)\b/i.test(name)) return 7
+  return 5
+}
 
 export function CollectionBrowser({ inventory, category = 'all', collection = '', availability = 'all', initialSearch = '' }: { inventory: Inventory; category?: string; collection?: string; availability?: string; initialSearch?: string }) {
   const [search, setSearch] = useState(initialSearch)
   const [status, setStatus] = useState(availability)
   const tabs = visibleGalleryCategories(inventory)
   const matching = galleryProducts(inventory, category, collection, status)
+  if (category === 'all' && !collection) matching.sort((a, b) => Number(a.sold) - Number(b.sold) || shopPriority(a) - shopPriority(b))
   const products = matching.filter((product) => `${product.name} ${product.description} ${product.productType ?? ''}`.toLowerCase().includes(search.trim().toLowerCase()))
   const label = tabs.find((item) => item.id === category)?.label ?? (category === 'featured-apparel' ? 'Featured Apparel' : 'All pieces')
   if (!galleryProducts(inventory).length) return null

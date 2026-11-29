@@ -7,9 +7,9 @@ import { InsiderQr } from '@/components/insider-qr'
 import { insiderHref } from '@/lib/insider'
 
 const NAV = [
-  { label: 'Live Launch', href: '/collections/live-launch', external: false },
+  { label: 'Shop All', href: '/collections', external: false },
   { label: 'Story', href: '/#story', external: false },
-  { label: 'Collections', href: '/#drops', external: false },
+  { label: 'Live Launch', href: '/collections/live-launch', external: false },
   { label: 'Apparel', href: '/collections?category=apparel&availability=available', external: false },
   { label: 'Books & Digital', href: '/#books-digital', external: false },
   { label: 'Custom', href: '/#custom', external: false },
