@@ -1,3 +1,4 @@
+import { googleQuoteFormUrl, TRAUMA_GOOGLE_FORM } from '@/lib/quote-delivery'
 import { publicPageMetadata } from '@/lib/seo'
 import { SiteHeader } from '@/components/site-header'
 import { LiveLaunchCollection } from '@/components/live-launch-collection'
@@ -38,6 +39,7 @@ export default function Page() {
         <FeaturedPieces inventory={inventory} />
         <InsiderPlacement placement="home" className="mx-auto max-w-7xl px-4 py-10 md:px-8" />
         <CustomInquiry
+          googleFormUrl={googleQuoteFormUrl(process.env.CUSTOM_ORDER_GOOGLE_FORM_URL || TRAUMA_GOOGLE_FORM)}
           action={process.env.CUSTOM_ORDER_FORM_ACTION && safeUrl(process.env.CUSTOM_ORDER_FORM_ACTION)
             ? process.env.CUSTOM_ORDER_FORM_ACTION : null}
           customProducts={storefrontProducts(inventory).filter(isApparel).map(({ id, name }) => ({ id, name }))}

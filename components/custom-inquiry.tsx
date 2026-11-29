@@ -16,20 +16,23 @@ const fieldClass = 'w-full min-h-12 border border-border bg-background px-4 py-3
 const labelClass = 'text-xs font-semibold uppercase tracking-widest text-muted-foreground'
 type CustomProduct = { id: string; name: string }
 
-export function CustomInquiry({ action = null, customProducts = [], initialType = '' }: {
+export function CustomInquiry({ action = null, googleFormUrl = null, customProducts = [], initialType = '' }: {
   action?: string | null
+  googleFormUrl?: string | null
   customProducts?: CustomProduct[]
   initialType?: string
 }) {
   const [selectedProduct, setSelectedProduct] = useState('')
   const [productType, setProductType] = useState(PRODUCT_TYPES.includes(initialType) ? initialType : '')
-  const [delivery, setDelivery] = useState<'direct' | 'depop'>('direct')
+  const [delivery, setDelivery] = useState<'direct' | 'email' | 'depop'>('direct')
   const [files, setFiles] = useState<File[]>([])
   const [fileError, setFileError] = useState('')
   const [emailDraft, setEmailDraft] = useState('')
   const [message, setMessage] = useState('')
   const [manualCopy, setManualCopy] = useState('')
   const isDepop = delivery === 'depop'
+  const isHosted = !!googleFormUrl && delivery === 'direct'
+  const formAction = delivery === 'direct' && !isHosted ? action : null
   const formRef = useRef<HTMLFormElement>(null)
   const filesRef = useRef<HTMLInputElement>(null)
   useEffect(() => {
@@ -44,7 +47,7 @@ export function CustomInquiry({ action = null, customProducts = [], initialType 
     if (selected.reduce((sum, file) => sum + file.size, 0) > MAX_TOTAL_SIZE) return 'Keep the total attachment size at or below 10 MB.'
     return ''
   }
-  function changeDelivery(next: 'direct' | 'depop') {
+  function changeDelivery(next: 'direct' | 'email' | 'depop') {
     if (next === delivery) return
     setDelivery(next)
     if (filesRef.current) filesRef.current.value = ''
@@ -85,7 +88,7 @@ export function CustomInquiry({ action = null, customProducts = [], initialType 
     }
   }
   function handleSubmit(event: FormEvent<HTMLFormElement>) {
-    if (isDepop || !action) {
+    if (!formAction) {
       event.preventDefault()
       return
     }
@@ -110,13 +113,20 @@ export function CustomInquiry({ action = null, customProducts = [], initialType 
           <p className="mt-3 text-sm text-muted-foreground">No fixed price or payment is collected here. A request does not place an order.</p>
           <a href={DEPOP_SHOP_URL} target="_blank" rel="noopener noreferrer" className="mt-6 inline-flex min-h-12 items-center gap-2 underline underline-offset-4">Contact TRAUMA on Depop <ArrowUpRight className="size-4" aria-hidden="true" /><span className="sr-only"> (opens in new tab)</span></a>
         </div>
-        <form ref={formRef} action={isDepop ? undefined : action ?? undefined} method="post" encType="multipart/form-data" onSubmit={handleSubmit}
+        <form ref={formRef} action={formAction ?? undefined} method="post" encType="multipart/form-data" onSubmit={handleSubmit}
           onInput={() => { if (emailDraft) setEmailDraft(''); if (manualCopy) setManualCopy(''); if (message) setMessage('') }}
-          aria-describedby="custom-delivery custom-privacy" className="flex min-w-0 flex-col gap-6 border border-border bg-card p-6 md:p-8 lg:col-span-7">
-          <div role="group" aria-label="Quote delivery method" className="grid grid-cols-2 gap-2">
-            <button type="button" aria-pressed={!isDepop} onClick={() => changeDelivery('direct')} className="min-h-12 border border-input px-3 py-2 text-sm font-semibold aria-pressed:border-accent aria-pressed:bg-background/60">{action ? 'Direct quote' : 'Email quote'}</button>
+          aria-describedby={isHosted ? "custom-google-delivery" : "custom-delivery custom-privacy"} className="flex min-w-0 flex-col gap-6 border border-border bg-card p-6 md:p-8 lg:col-span-7">
+          <div role="group" aria-label="Quote delivery method" className={googleFormUrl ? "grid grid-cols-3 gap-2" : "grid grid-cols-2 gap-2"}>
+            <button type="button" aria-pressed={delivery === 'direct'} onClick={() => changeDelivery('direct')} className="min-h-12 border border-input px-3 py-2 text-sm font-semibold aria-pressed:border-accent aria-pressed:bg-background/60">{googleFormUrl || action ? 'Direct quote' : 'Email quote'}</button>
+            {googleFormUrl && <button type="button" aria-pressed={delivery === 'email'} onClick={() => changeDelivery('email')} className="min-h-12 border border-input px-3 py-2 text-sm font-semibold aria-pressed:border-accent aria-pressed:bg-background/60">Email quote</button>}
             <button type="button" aria-pressed={isDepop} onClick={() => changeDelivery('depop')} className="min-h-12 border border-input px-3 py-2 text-sm font-semibold aria-pressed:border-accent aria-pressed:bg-background/60">Depop quote</button>
           </div>
+          {isHosted ? (
+            <>
+              <p id="custom-google-delivery" className="text-sm text-muted-foreground">Complete the Google Form to send your quote request. Google Forms confirms when your response is submitted.</p>
+              <a href={googleFormUrl} referrerPolicy="no-referrer" className="inline-flex min-h-12 items-center justify-center gap-2 bg-primary px-5 py-4 text-sm font-bold uppercase tracking-widest text-primary-foreground hover:bg-accent">Open quote form <ArrowUpRight className="size-4" aria-hidden="true" /></a>
+            </>
+          ) : <>
           {!isDepop && <input type="hidden" name="subject" value="TRAUMA custom quote request" />}
           <div className="grid gap-6 sm:grid-cols-2">
             {!isDepop && <>
@@ -141,13 +151,14 @@ export function CustomInquiry({ action = null, customProducts = [], initialType 
           </div>}
           <div className="flex flex-col gap-2"><label htmlFor="quote-notes" className={labelClass}>Additional notes (optional)</label><textarea id="quote-notes" name="additional_notes" rows={3} maxLength={3000} className={fieldClass} /></div>
           <p id="custom-privacy" className="text-xs leading-relaxed text-muted-foreground">{isDepop ? 'Keep Depop conversations and payments on Depop. Do not paste email addresses, phone numbers, addresses, or payment details.' : 'Your contact information and design files are used to respond to your quote request. Only share information and artwork you want TRAUMA to receive.'}</p>
-          <p id="custom-delivery" className="text-sm leading-relaxed text-muted-foreground">{isDepop ? 'Copy the order details, then message TRAUMA on Depop. This does not collect contact details or send anything.' : action ? 'Submitting sends your details and files to TRAUMA’s quote service. The service’s response page confirms receipt.' : 'Online quote delivery is not connected yet. Prepare an email draft below; attach any files separately in your mail app.'}</p>
-          <button type={!isDepop && action ? "submit" : "button"} onClick={isDepop ? copyDepopQuote : action ? undefined : prepareEmail} disabled={!isDepop && !!fileError} className="inline-flex min-h-12 items-center justify-center gap-2 bg-primary px-5 py-4 text-sm font-bold uppercase tracking-widest text-primary-foreground hover:bg-accent disabled:cursor-not-allowed disabled:opacity-50">{isDepop ? 'Copy quote for Depop' : action ? 'Request a Custom Quote' : 'Prepare email quote'}<ArrowUpRight className="size-4" aria-hidden="true" /></button>
-          {!isDepop && action && <button type="button" onClick={prepareEmail} disabled={!!fileError} className="min-h-12 border border-input px-5 py-3 text-sm font-semibold hover:border-accent">Prepare email quote</button>}
+          <p id="custom-delivery" className="text-sm leading-relaxed text-muted-foreground">{isDepop ? 'Copy the order details, then message TRAUMA on Depop. This does not collect contact details or send anything.' : formAction ? 'Submitting sends your details and files to TRAUMA’s quote service. The service’s response page confirms receipt.' : 'Prepare an email draft below; attach any files separately in your mail app.'}</p>
+          <button type={formAction ? "submit" : "button"} onClick={isDepop ? copyDepopQuote : formAction ? undefined : prepareEmail} disabled={!isDepop && !!fileError} className="inline-flex min-h-12 items-center justify-center gap-2 bg-primary px-5 py-4 text-sm font-bold uppercase tracking-widest text-primary-foreground hover:bg-accent disabled:cursor-not-allowed disabled:opacity-50">{isDepop ? 'Copy quote for Depop' : formAction ? 'Request a Custom Quote' : 'Prepare email quote'}<ArrowUpRight className="size-4" aria-hidden="true" /></button>
+          {formAction && <button type="button" onClick={prepareEmail} disabled={!!fileError} className="min-h-12 border border-input px-5 py-3 text-sm font-semibold hover:border-accent">Prepare email quote</button>}
           {!isDepop && emailDraft && <a href={emailDraft} className="inline-flex min-h-12 items-center justify-center bg-primary px-5 py-3 font-semibold text-primary-foreground">Email this quote request</a>}
           <p role="status" aria-live="polite" className="whitespace-pre-wrap break-words text-sm text-muted-foreground">{message}</p>
           {isDepop && manualCopy && <label className="flex flex-col gap-2 text-sm">Order details to copy<textarea readOnly value={manualCopy} onFocus={(event) => event.currentTarget.select()} rows={6} className={fieldClass} /></label>}
           {isDepop && <a href={DEPOP_SHOP_URL} target="_blank" rel="noopener noreferrer" className="inline-flex min-h-12 items-center gap-2 self-start underline underline-offset-4">Open TRAUMA on Depop <ArrowUpRight className="size-4" aria-hidden="true" /><span className="sr-only"> (opens in new tab)</span></a>}
+          </>}
         </form>
       </div>
     </section>
