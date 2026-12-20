@@ -10,6 +10,7 @@ export const siteUrl = new URL(`${configuredUrl.origin}/`)
 export const canonicalUrl = (path: string) => new URL(path, siteUrl).href
 
 export const PUBLIC_PAGE_SEO = {
+  '/shop': { title: 'Shop Now | TRAUMA Custom Clothing', description: 'Shop available TRAUMA apparel, hats and one-of-one pieces. Original product photos, clear prices and direct PayPal checkout. Ships from Albany, Illinois.' },
   '/': { title: 'TRAUMA Custom Clothing | Streetwear With a Story', description: 'Shop TRAUMA Custom Clothing: trucker hats, graphic hoodies and custom streetwear for mental health awareness, overdose awareness and the recovery community.' },
   '/collections': { title: 'Streetwear, Trucker Hats & Hoodies | TRAUMA Custom Clothing', description: 'Browse TRAUMA Custom Clothing trucker hats, graphic hoodies, tees and reworked denim. Explore streetwear with a story, real product photos and purchase options.' },
   '/collections/tiktok': { title: 'TikTok Streetwear Collection | TRAUMA Custom Clothing', description: 'Explore TRAUMA Custom Clothing statement trucker hats, graphic hoodies and custom denim. Find your next streetwear piece and view its purchase options.' },
