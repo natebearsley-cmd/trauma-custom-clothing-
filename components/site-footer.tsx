@@ -2,6 +2,7 @@ import { ArrowUpRight } from 'lucide-react'
 import { InsiderPlacement } from '@/components/insider-placement'
 import { DEPOP_SHOP_HANDLE, DEPOP_SHOP_URL, TIKTOK_URL, PAYHIP_SHOP_URL } from '@/lib/site'
 import { BRAND_DESCRIPTION, BRAND_TAGLINE } from '@/lib/brand'
+import { CONTACT_EMAIL, CONTACT_EMAIL_URL } from '@/lib/contact'
 
 export function SiteFooter() {
   return (
@@ -15,7 +16,16 @@ export function SiteFooter() {
           <p className="mt-3 font-semibold">{BRAND_TAGLINE}</p>
         </div>
         <InsiderPlacement placement="footer" compact />
-        <h2 className="section-title">Contact</h2>
+        <div>
+          <h2 className="section-title">Contact</h2>
+          <p className="mt-3 text-sm text-muted-foreground">
+            Orders, shipping, and custom pieces:{' '}
+            <a href={CONTACT_EMAIL_URL} className="break-all font-semibold text-foreground underline underline-offset-4 hover:text-accent">
+              {CONTACT_EMAIL}
+            </a>
+          </p>
+          <p className="mt-1 text-sm text-muted-foreground">Ships from Albany, Illinois 61230.</p>
+        </div>
         <div className="flex flex-col gap-6 border-t border-border pt-8 md:flex-row md:items-center md:justify-between">
           <p className="text-sm text-muted-foreground">
             {`© ${new Date().getFullYear()} Trauma Custom Clothing. All rights reserved.`}
