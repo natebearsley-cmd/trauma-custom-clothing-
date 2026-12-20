@@ -41,13 +41,15 @@ test('launch catalog references existing records without inventing missing produ
   assert.equal(pmh.physicalInventoryTag, '0461')
   assert.equal(pmh.paypalUrl, hat.paypalUrl)
   assert.deepEqual(pmh.missing, [])
-  const pink = rows.find((p) => p.sku === 'RTS-001')
-  assert.equal(pink.product, undefined)
-  assert.equal(pink.physicalInventoryTag, null)
-  assert.equal(pink.paypalUrl, null)
-  assert.ok(pink.missing.includes('Connect existing product'))
-  const anx = rows.find((p) => p.sku === 'ANX-001')
-  assert.equal(anx.product, undefined)
-  assert.equal(anx.physicalInventoryTag, null)
+  // RTS-001 and ANX-001 records now exist with owner-entered PayPal links,
+  // but stay off the shop until they have photos and are published.
+  for (const [sku, tag] of [['RTS-001', '0465'], ['ANX-001', '0470']]) {
+    const row = rows.find((p) => p.sku === sku)
+    assert.equal(row.physicalInventoryTag, tag)
+    assert.ok(row.paypalUrl)
+    assert.ok(row.missing.includes('Original photos'))
+    assert.ok(row.missing.includes('Publish product'))
+    assert.ok(!row.missing.includes('Connect existing product'))
+  }
   assert.deepEqual(paypalShopProducts(inventory).map((p) => p.sku), ['PMH-001'])
 })
