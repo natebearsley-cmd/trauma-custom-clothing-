@@ -6,6 +6,7 @@ import { FeaturedPiecesRail } from '@/components/featured-pieces-rail'
 import { galleryCategory, galleryProducts, type Inventory, type Product } from '@/lib/inventory'
 
 const heroIds = [
+  'so-far-survived-zip-hoodie',
   'trauma-made-me-denim-jacket',
   'toxic-trauma-bond',
   'ptsd-edition-me-vs-myself-hoodie',
