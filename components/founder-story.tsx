@@ -39,7 +39,7 @@ export function FounderStory() {
 
         <div className="lg:col-span-7">
           <p className="text-xs font-semibold uppercase tracking-[0.35em] text-accent">
-            Founder · Author · Recovery Coach · Entrepreneur
+            Founder · Published Author · CCAR-Certified Recovery Coach · Psychology Student
           </p>
           <h2 className="mt-3 text-balance font-display text-5xl uppercase leading-none text-foreground md:text-7xl">Founder Story</h2>
           <div className="mt-6 space-y-1 font-display text-2xl text-accent sm:text-3xl">
@@ -51,6 +51,7 @@ export function FounderStory() {
             {STORY.map((paragraph) => <p key={paragraph}>{paragraph}</p>)}
           </div>
           <p className="mt-6 font-semibold">— Nathanial Bearsley</p>
+          <p className="mt-1 text-sm text-muted-foreground">CCAR-certified Recovery Coach · B.S. Psychology student, Post University</p>
           <div className="mt-8 flex flex-wrap gap-3">
             <Link href="/collections" className="inline-flex min-h-12 items-center justify-center bg-primary px-5 py-3 text-sm font-semibold text-primary-foreground hover:bg-accent">Explore TRAUMA Collections</Link>
             <Link href="/custom-orders" className="inline-flex min-h-12 items-center justify-center border border-input px-5 py-3 text-sm font-semibold hover:border-accent">Request Custom Piece</Link>
@@ -65,6 +66,17 @@ export function FounderStory() {
               Explore Nathanial’s existing releases on Payhip. Purchases and
               payments are handled on Payhip.
             </p>
+            <a
+              href="https://payhip.com/b/FL5sw"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="mt-6 block border border-border p-4 hover:border-accent"
+            >
+              <span className="text-xs font-semibold uppercase tracking-[0.25em] text-accent">Start here</span>
+              <span className="mt-1 block font-display text-2xl uppercase">30 Days of Rebuilding</span>
+              <span className="mt-1 block text-sm text-muted-foreground">A raw guided journal: one hard question, one action, every day for 30 days.</span>
+              <span className="sr-only"> (opens in new tab)</span>
+            </a>
             <a
               href={PAYHIP_SHOP_URL}
               target="_blank"
