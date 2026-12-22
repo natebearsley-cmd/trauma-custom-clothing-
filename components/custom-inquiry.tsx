@@ -107,8 +107,8 @@ export function CustomInquiry({ action = null, googleFormUrl = null, customProdu
         <div className="lg:col-span-5">
           <p className="eyebrow">TRAUMA · Custom orders</p>
           <h2 id="custom-heading" className="mt-3 font-display text-5xl uppercase leading-none md:text-7xl">Custom Orders</h2>
-          <p className="mt-6 max-w-md text-lg leading-relaxed text-muted-foreground">Custom apparel for your story, your business, or your team. Share your idea and request a personal quote.</p>
-          <p className="mt-5 max-w-md text-sm leading-relaxed text-muted-foreground">Printing equipment is being prepared. Production timing and availability will be confirmed with your quote.</p>
+          <p className="mt-6 max-w-md text-lg leading-relaxed text-muted-foreground">Custom apparel for your story, your business, or your team, from one piece to 100+. Have a piece you love? Send it in and we will rework, repair, or upscale it. Share your idea and request a personal quote.</p>
+          <p className="mt-5 max-w-md text-sm leading-relaxed text-muted-foreground">Bulk and team orders welcome. Every order is pressed by hand and checked before it ships. Production timing and availability will be confirmed with your quote.</p>
           <p className="mt-8 font-display text-3xl uppercase">Request a Custom Quote</p>
           <p className="mt-3 text-sm text-muted-foreground">No fixed price or payment is collected here. A request does not place an order.</p>
           <a href={DEPOP_SHOP_URL} target="_blank" rel="noopener noreferrer" className="mt-6 inline-flex min-h-12 items-center gap-2 underline underline-offset-4">Contact TRAUMA on Depop <ArrowUpRight className="size-4" aria-hidden="true" /><span className="sr-only"> (opens in new tab)</span></a>
