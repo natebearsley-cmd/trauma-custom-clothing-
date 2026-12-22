@@ -2,7 +2,7 @@ import type { Product } from './inventory'
 
 export const SHIPPING_ORIGIN_POSTAL_CODE = '61230'
 export const SHIPPING_ORIGIN = `Albany, Illinois ${SHIPPING_ORIGIN_POSTAL_CODE}, USA`
-export const PROCESSING_TIME = 'In-stock items usually ship the next business day, and every order ships within the same business week (5 business days). Larger or custom orders can take a few extra days, and we will confirm timing with you'
+export const PROCESSING_TIME = 'Ready-made pieces on hand ship the next business day. New custom prints usually ship within 3–5 business days so each design is made right and pressed to our quality standard, and smaller prints made in-house can ship sooner. We confirm timing with your quote'
 export const DEFAULT_SHIPPING_SERVICE = 'UPS Ground' as const
 export const SHIPPING_SERVICES = [DEFAULT_SHIPPING_SERVICE, 'USPS Ground Advantage'] as const
 export type ShippingService = typeof SHIPPING_SERVICES[number]
