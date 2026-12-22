@@ -1584,6 +1584,49 @@
       "published": true,
       "featured": false,
       "ownerConfirmed": true
+    },
+    {
+      "id": "mentally-exhausted-still-breathing-rework-jacket",
+      "name": "Mentally Exhausted Still Breathing Rework Jacket",
+      "brand": "TRAUMA",
+      "category": "Apparel",
+      "productType": "One-of-One Reworked Zip Jacket",
+      "orderType": "ready-made",
+      "requestCustomPiece": true,
+      "size": "XL",
+      "color": "Black",
+      "condition": "New without tags",
+      "photos": [
+        "/images/products/rework-jacket/rework-jacket-back-1.jpg",
+        "/images/products/rework-jacket/rework-jacket-front-2.jpg",
+        "/images/products/rework-jacket/rework-jacket-front-3.jpg",
+        "/images/products/rework-jacket/rework-jacket-tag-4.jpg"
+      ],
+      "photoViews": [
+        "back",
+        "front",
+        "front",
+        "other"
+      ],
+      "description": "Brand-new Chaps zip jacket (never worn, no tags), reworked by hand into a TRAUMA one-of-one.\n\nBack: TRAUMA CC skull lettering with the Mentally Exhausted / Still Breathing artwork.\nFront: TRAUMA CC chest print and the Not Broken / Never Broke. Just Bent. patch.\nSleeves: Respect the Scars band and custom art.\n\nSize XL. 100% polyester shell, 60% cotton / 40% polyester plaid lining. Only one exists.",
+      "themes": [
+        "Mentally exhausted, still breathing",
+        "Never broke, just bent",
+        "Respect the scars"
+      ],
+      "price": 120,
+      "currency": "USD",
+      "purchaseUrl": "",
+      "payhipUrl": "",
+      "depopUrl": "https://www.depop.com/traumacc/",
+      "paypalUrl": "https://paypal.me/NathanialBearsley",
+      "source": "manual",
+      "sourceUrl": "",
+      "sold": false,
+      "soldDisplay": "show",
+      "published": true,
+      "featured": false,
+      "ownerConfirmed": true
     }
   ],
   "payments": {
