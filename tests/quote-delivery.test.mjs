@@ -14,6 +14,6 @@ test('direct intake accepts only HTTPS Google responder links', () => {
 })
 
 test('approved block contains the exact payment safety line and no checkout URL', () => {
-  assert.ok(QUOTE_PAYMENT_INSTRUCTIONS.endsWith("We never take card numbers by phone, text, or DM. If a payment link doesn't come from contact@traumacc.com or a squareup.com page, it isn't us."))
+  assert.ok(QUOTE_PAYMENT_INSTRUCTIONS.endsWith("We never take card numbers by phone, text, or DM. If a payment link doesn't come from traumacustomclothingofficial@gmail.com or a squareup.com page, it isn't us."))
   assert.doesNotMatch(QUOTE_PAYMENT_INSTRUCTIONS, /https?:\/\//i)
 })
