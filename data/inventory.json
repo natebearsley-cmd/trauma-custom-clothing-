@@ -194,7 +194,7 @@
       "sourceUrl": "https://www.depop.com/traumacc/",
       "sold": false,
       "soldDisplay": "show",
-      "published": true,
+      "published": false,
       "featured": true,
       "ownerConfirmed": true,
       "paypalUrl": "https://paypal.me/NathanialBearsley",
@@ -204,7 +204,7 @@
       ],
       "featuredApparel": true,
       "featuredCollection": true,
-      "homepageCollection": true,
+      "homepageCollection": false,
       "tiktokShopStatus": "ready"
     },
     {

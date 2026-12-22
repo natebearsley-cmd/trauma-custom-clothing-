@@ -9,7 +9,6 @@ const heroIds = [
   'trauma-made-me-denim-jacket',
   'toxic-trauma-bond',
   'ptsd-edition-me-vs-myself-hoodie',
-  'trauma-cc-ecko-carpenter-jeans',
   'still-breathing-bleach-wash-graphic-tee',
 ]
 
@@ -63,7 +62,7 @@ export function FeaturedPieces({ inventory }: { inventory: Inventory }) {
     { title: 'Varsity Jacket', product: available.find((p) => /\bvarsity\b.*\bjacket\b/i.test(`${p.name} ${p.productType ?? ''}`)) },
     { title: 'Pressure Makes Diamonds Hat', product: available.find((p) => galleryCategory(p) === 'headwear' && /pressure makes diamonds/i.test(`${p.name} ${p.productType ?? ''}`)) },
     { title: 'Unspoken Collection', product: select(['unspoken-tie-dye-graphic-tee-small', 'unspoken-red-letter-trucker', 'unspoken-purple-trucker', 'unspoken-pink-custom-high-tops'])[0], href: '/collections?availability=available&q=Unspoken' },
-    { title: 'Reworked Denim', product: select(['trauma-cc-ecko-carpenter-jeans', 'trauma-made-me-denim-jacket', 'pressure-makes-diamonds-army-patch-capris'])[0], href: '/collections?category=denim&availability=available' },
+    { title: 'Reworked Denim', product: select(['trauma-made-me-denim-jacket', 'pressure-makes-diamonds-army-patch-capris'])[0], href: '/collections?category=denim&availability=available' },
   ]
   const bestSellers = select(bestSellerIds)
   const accessories = select(accessoryIds)
