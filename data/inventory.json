@@ -1599,12 +1599,14 @@
       "photos": [
         "/images/products/rework-jacket/rework-jacket-back-1.jpg",
         "/images/products/rework-jacket/rework-jacket-front-2.jpg",
+        "/images/products/rework-jacket/rework-jacket-detail-5.jpg",
         "/images/products/rework-jacket/rework-jacket-front-3.jpg",
         "/images/products/rework-jacket/rework-jacket-tag-4.jpg"
       ],
       "photoViews": [
         "back",
         "front",
+        "other",
         "front",
         "other"
       ],
