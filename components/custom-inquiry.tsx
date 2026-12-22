@@ -109,8 +109,17 @@ export function CustomInquiry({ action = null, googleFormUrl = null, customProdu
           <h2 id="custom-heading" className="mt-3 font-display text-5xl uppercase leading-none md:text-7xl">Custom Orders</h2>
           <p className="mt-6 max-w-md text-lg leading-relaxed text-muted-foreground">Custom apparel for your story, your business, or your team, from one piece to 100+. Have a piece you love? Send it in and we will rework, repair, or upscale it. Share your idea and request a personal quote.</p>
           <p className="mt-5 max-w-md text-sm leading-relaxed text-muted-foreground">Bulk and team orders welcome. Every order is pressed by hand and checked before it ships. Production timing and availability will be confirmed with your quote.</p>
+          <div className="mt-8 max-w-md border border-border p-5">
+            <p className="text-xs font-semibold uppercase tracking-[0.25em] text-accent">Front &amp; back print pricing</p>
+            <ul className="mt-3 space-y-1 text-base">
+              <li className="flex justify-between"><span>Hoodie</span><span className="font-semibold">$109</span></li>
+              <li className="flex justify-between"><span>Long sleeve or thermal</span><span className="font-semibold">$89</span></li>
+              <li className="flex justify-between"><span>T-shirt</span><span className="font-semibold">$69</span></li>
+            </ul>
+            <p className="mt-3 text-sm text-muted-foreground">One-of-ones and bulk orders are quoted individually.</p>
+          </div>
           <p className="mt-8 font-display text-3xl uppercase">Request a Custom Quote</p>
-          <p className="mt-3 text-sm text-muted-foreground">No fixed price or payment is collected here. A request does not place an order.</p>
+          <p className="mt-3 text-sm text-muted-foreground">No payment is collected here. A request does not place an order.</p>
           <a href={DEPOP_SHOP_URL} target="_blank" rel="noopener noreferrer" className="mt-6 inline-flex min-h-12 items-center gap-2 underline underline-offset-4">Contact TRAUMA on Depop <ArrowUpRight className="size-4" aria-hidden="true" /><span className="sr-only"> (opens in new tab)</span></a>
         </div>
         <form ref={formRef} action={formAction ?? undefined} method="post" encType="multipart/form-data" onSubmit={handleSubmit}
