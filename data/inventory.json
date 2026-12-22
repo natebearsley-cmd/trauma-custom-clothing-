@@ -1547,6 +1547,43 @@
       "ownerConfirmed": true,
       "featuredCollection": true,
       "homepageCollection": true
+    },
+    {
+      "id": "loose-lips-sink-ships-thermal",
+      "name": "Loose Lips Sink Ships Thermal",
+      "brand": "TRAUMA",
+      "category": "Tops",
+      "productType": "Waffle-Knit Thermal",
+      "orderType": "custom",
+      "requestCustomPiece": true,
+      "size": "",
+      "color": "Charcoal gray",
+      "condition": "",
+      "photos": [
+        "/images/products/loose-lips/loose-lips-thermal-back-1.jpg"
+      ],
+      "photoViews": [
+        "back"
+      ],
+      "description": "Full-color Loose Lips Sink Ships back print on a waffle-knit thermal, pressed by hand. Made to order and known for one-of-ones: request a quote to choose your size and color, or customize it with your own twist. Timing and price are confirmed with your quote.",
+      "themes": [
+        "Loose lips sink ships",
+        "Watch what you say",
+        "Respect the scars"
+      ],
+      "price": null,
+      "currency": "USD",
+      "purchaseUrl": "",
+      "payhipUrl": "",
+      "depopUrl": "",
+      "paypalUrl": "",
+      "source": "manual",
+      "sourceUrl": "",
+      "sold": false,
+      "soldDisplay": "show",
+      "published": true,
+      "featured": false,
+      "ownerConfirmed": true
     }
   ],
   "payments": {
