@@ -1630,7 +1630,63 @@
       "soldDisplay": "show",
       "published": true,
       "featured": true,
-      "ownerConfirmed": true
+      "ownerConfirmed": true,
+      "sku": "MESB-JKT-001"
+    },
+    {
+      "id": "so-far-survived-zip-hoodie",
+      "name": "So Far You've Survived 100% Of Your Worst Days Full Zip Hoodie",
+      "brand": "Trauma Custom Clothing (T.C.C.)",
+      "category": "Apparel",
+      "collection": "Hero Collection",
+      "productType": "Full Zip Hoodie",
+      "orderType": "ready-made",
+      "size": "XL",
+      "condition": "New With Tags",
+      "color": "Black",
+      "price": null,
+      "currency": "USD",
+      "description": "TRAUMA CC \"So Far You've Survived 100% Of Your Worst Days\" full zip hoodie. A one-of-one TRAUMA piece with custom hood artwork, rose sleeve graphic, TRAUMA CC sleeve branding and a full front-and-back print package.\n\nSize XL, new with tags.\n\nBuilt From Trauma. Never Broke. Just Bent.",
+      "features": [
+        "Full zip construction",
+        "Custom hood artwork",
+        "TRAUMA CC sleeve branding",
+        "Rose sleeve graphic",
+        "\"Pressure Makes Diamonds\" sleeve detail",
+        "Front and back graphic package",
+        "Heavyweight feel",
+        "Limited handcrafted release"
+      ],
+      "themes": [
+        "Survival",
+        "Recovery",
+        "Mental Health Awareness",
+        "Resilience"
+      ],
+      "requestCustomPiece": true,
+      "photos": [
+        "/images/products/featured-depop/so-far-survived-zip-hoodie-1.jpg",
+        "/images/products/featured-depop/so-far-survived-zip-hoodie-2.jpg"
+      ],
+      "photoViews": [
+        "back",
+        "other"
+      ],
+      "purchaseUrl": "",
+      "payhipUrl": "",
+      "depopUrl": "https://www.depop.com/traumacc/",
+      "source": "manual",
+      "sourceUrl": "",
+      "sold": false,
+      "soldDisplay": "show",
+      "published": true,
+      "featured": true,
+      "ownerConfirmed": true,
+      "featuredApparel": true,
+      "featuredCollection": true,
+      "homepageCollection": true,
+      "stockQuantity": 1,
+      "sku": "SFS-ZIP-001"
     }
   ],
   "payments": {

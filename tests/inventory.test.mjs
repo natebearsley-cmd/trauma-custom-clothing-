@@ -617,18 +617,18 @@ test('every selected Depop draft appears in Featured Apparel after approval', as
   const { DEPOP_SHOP_URL, galleryProducts, homepageProducts, productDestination } = await import('../lib/inventory.ts')
   const data = copy()
   const selected = data.products.filter((p) => p.photos.some((url) => url.startsWith('/images/products/featured-depop/')))
-  assert.equal(selected.length, 25)
+  assert.equal(selected.length, 26)
   assert.ok(selected.every((p) => !p.published && p.featuredApparel && productDestination(p)?.url === DEPOP_SHOP_URL))
   assert.equal(galleryProducts(data, 'featured-apparel').length, 0)
   for (const product of selected) product.published = true
-  assert.equal(galleryProducts(data, 'featured-apparel').length, 25)
+  assert.equal(galleryProducts(data, 'featured-apparel').length, 26)
   assert.ok(homepageProducts(data).every((p) => p.featuredApparel))
 })
 
-test('release shows all 25 owner-approved photo listings and only populated category tabs', async () => {
+test('release shows all 26 owner-approved photo listings and only populated category tabs', async () => {
   const { DEPOP_SHOP_URL, galleryProducts, visibleGalleryCategories, paypalDestination, productDestination } = await import('../lib/inventory.ts')
   const pieces = galleryProducts(releasedInventory, 'featured')
-  assert.equal(pieces.length, 25)
+  assert.equal(pieces.length, 26)
   assert.ok(pieces.every((p) => p.photos.length > 0 && p.ownerConfirmed && productDestination(p)?.url === DEPOP_SHOP_URL))
   assert.ok(pieces.every((p) => p.price === null ? !paypalDestination(p) : !!paypalDestination(p)))
   const visible = visibleGalleryCategories(releasedInventory).map((tab) => tab.id)

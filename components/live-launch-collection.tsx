@@ -2,7 +2,7 @@ import Link from 'next/link'
 import { ProductCard } from '@/components/product-card'
 import { galleryProducts, type Inventory } from '@/lib/inventory'
 
-const launchSkus = ['PMH-001', 'RTS-001', 'ANX-001', 'UNS-XXL-001', 'RTSH-006']
+const launchSkus = ['MESB-JKT-001', 'SFS-ZIP-001', 'PMH-001', 'RTS-001', 'ANX-001', 'UNS-XXL-001', 'RTSH-006']
 
 export function LiveLaunchCollection({ inventory }: { inventory: Inventory }) {
   const products = galleryProducts(inventory, 'all', '', 'available')
