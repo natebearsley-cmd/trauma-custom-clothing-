@@ -1644,7 +1644,7 @@
       "size": "XL",
       "condition": "New With Tags",
       "color": "Black",
-      "price": null,
+      "price": 97.99,
       "currency": "USD",
       "description": "TRAUMA CC \"So Far You've Survived 100% Of Your Worst Days\" full zip hoodie. A one-of-one TRAUMA piece with custom hood artwork, rose sleeve graphic, TRAUMA CC sleeve branding and a full front-and-back print package.\n\nSize XL, new with tags.\n\nBuilt From Trauma. Never Broke. Just Bent.",
       "features": [
@@ -1686,7 +1686,8 @@
       "featuredCollection": true,
       "homepageCollection": true,
       "stockQuantity": 1,
-      "sku": "SFS-ZIP-001"
+      "sku": "SFS-ZIP-001",
+      "paypalUrl": "https://paypal.me/NathanialBearsley"
     }
   ],
   "payments": {
