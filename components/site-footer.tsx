@@ -1,6 +1,6 @@
 import { ArrowUpRight } from 'lucide-react'
 import { InsiderPlacement } from '@/components/insider-placement'
-import { DEPOP_SHOP_HANDLE, DEPOP_SHOP_URL, TIKTOK_URL, PAYHIP_SHOP_URL } from '@/lib/site'
+import { DEPOP_SHOP_HANDLE, DEPOP_SHOP_URL, TIKTOK_URL, PAYHIP_SHOP_URL, INSTAGRAM_URL, YOUTUBE_URL } from '@/lib/site'
 import { BRAND_DESCRIPTION, BRAND_TAGLINE } from '@/lib/brand'
 
 export function SiteFooter() {
@@ -62,6 +62,28 @@ export function SiteFooter() {
                 className="inline-flex min-h-11 items-center gap-1 text-xs font-semibold uppercase tracking-[0.2em] text-foreground hover:text-accent"
               >
                 TikTok · @nateb19841
+                <ArrowUpRight className="size-3.5" aria-hidden="true" />
+              </a>
+            </li>
+            <li>
+              <a
+                href={INSTAGRAM_URL}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex min-h-11 items-center gap-1 text-xs font-semibold uppercase tracking-[0.2em] text-foreground hover:text-accent"
+              >
+                Instagram · @nate.natenate1
+                <ArrowUpRight className="size-3.5" aria-hidden="true" />
+              </a>
+            </li>
+            <li>
+              <a
+                href={YOUTUBE_URL}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex min-h-11 items-center gap-1 text-xs font-semibold uppercase tracking-[0.2em] text-foreground hover:text-accent"
+              >
+                YouTube · TRAUMA CC
                 <ArrowUpRight className="size-3.5" aria-hidden="true" />
               </a>
             </li>

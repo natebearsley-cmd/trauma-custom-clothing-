@@ -1,3 +1,5 @@
 export { DEPOP_SHOP_HANDLE, DEPOP_SHOP_URL } from './inventory'
 export const TIKTOK_URL = 'https://www.tiktok.com/@nateb19841'
 export const PAYHIP_SHOP_URL = 'https://payhip.com/Thereversal1'
+export const INSTAGRAM_URL = 'https://www.instagram.com/nate.natenate1/'
+export const YOUTUBE_URL = 'https://www.youtube.com/channel/UCCC94daKzYzYr4WPtaahPxg'
