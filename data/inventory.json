@@ -1739,6 +1739,54 @@
       "ownerConfirmed": true,
       "stockQuantity": 1,
       "sku": "BFP-TEE-001"
+    },
+    {
+      "id": "respect-the-scars-crewneck",
+      "name": "Respect The Scars Premium Crewneck",
+      "brand": "Trauma Custom Clothing (T.C.C.)",
+      "category": "Apparel",
+      "productType": "Crewneck Sweatshirt",
+      "orderType": "ready-made",
+      "size": "M",
+      "color": "Charcoal Grey",
+      "condition": "Brand New",
+      "price": 79.89,
+      "currency": "USD",
+      "description": "TRAUMA CC \"Respect The Scars\" crewneck with custom artwork on the front, back and both sleeves.\n\nFront: \"Trauma has me wondering what version you meet next hour\" angel artwork above Respect The Scars.\nBack: TRAUMA CC lettering over a large purple angel graphic.\nSleeves: TRAUMA CC and Suffered.\n\nCharcoal grey, size M, new condition. One-of-one TRAUMA piece. Every scar tells a story. Every setback builds strength. Measurements available on request.",
+      "features": [
+        "Front, back and sleeve graphics",
+        "Large purple angel back print",
+        "Respect The Scars collection",
+        "TRAUMA CC hem label"
+      ],
+      "themes": [
+        "Respect the scars",
+        "Resilience",
+        "Growth",
+        "Mental health awareness"
+      ],
+      "photos": [
+        "/images/products/respect-the-scars-crewneck/respect-the-scars-crewneck-1.jpg",
+        "/images/products/respect-the-scars-crewneck/respect-the-scars-crewneck-2.jpg",
+        "/images/products/respect-the-scars-crewneck/respect-the-scars-crewneck-3.jpg"
+      ],
+      "photoViews": [
+        "front",
+        "back",
+        "detail"
+      ],
+      "purchaseUrl": "",
+      "payhipUrl": "",
+      "depopUrl": "https://www.depop.com/products/traubacc-trauma-custom-clothing-respect-the-f064/",
+      "source": "depop",
+      "sourceUrl": "https://www.depop.com/products/traubacc-trauma-custom-clothing-respect-the-f064/",
+      "sold": false,
+      "soldDisplay": "show",
+      "published": true,
+      "featured": false,
+      "ownerConfirmed": true,
+      "stockQuantity": 1,
+      "sku": "RTS-CRW-001"
     }
   ],
   "payments": {
