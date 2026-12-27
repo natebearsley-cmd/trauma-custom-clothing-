@@ -1690,6 +1690,55 @@
       "sku": "SFS-ZIP-001",
       "paypalUrl": "https://www.paypal.com/ncp/payment/CG29RS6DZ2NTC",
       "freeShipping": true
+    },
+    {
+      "id": "built-from-pain-angel-wings-tee",
+      "name": "Built From Pain Angel Wings Graphic Tee",
+      "brand": "Trauma Custom Clothing (T.C.C.)",
+      "category": "Apparel",
+      "productType": "Graphic T-Shirt",
+      "orderType": "ready-made",
+      "size": "XL",
+      "color": "Red",
+      "condition": "Brand New",
+      "price": 44.74,
+      "currency": "USD",
+      "description": "TRAUMA CC Built From Pain angel wings graphic tee. The front artwork shows the battle people carry inside: racing thoughts, self-doubt, emotions and mental stress. \"Never Broke. Just Bent.\"\n\nBack: Built From Pain, with \"So far you've survived 100% of your worst days.\"\n\nSleeve print: Still Breathing / Built From Pain / Respect The Scars. Woven TRAUMA labels. Size XL, red, brand new. One-of-one TRAUMA piece. Measurements available on request.",
+      "features": [
+        "Oversized front angel-wing graphic",
+        "Back print: So Far You've Survived 100% Of Your Worst Days",
+        "Sleeve graphics",
+        "Woven TRAUMA CC labels",
+        "Built From Pain collection"
+      ],
+      "themes": [
+        "Mental health awareness",
+        "Perseverance",
+        "Recovery",
+        "Resilience"
+      ],
+      "photos": [
+        "/images/products/featured-depop/built-from-pain-angel-wings-tee-1.jpg",
+        "/images/products/featured-depop/built-from-pain-angel-wings-tee-2.jpg",
+        "/images/products/featured-depop/built-from-pain-angel-wings-tee-3.jpg"
+      ],
+      "photoViews": [
+        "front",
+        "detail",
+        "back"
+      ],
+      "purchaseUrl": "",
+      "payhipUrl": "",
+      "depopUrl": "https://www.depop.com/products/trauaacc-trauma-cc-built-from-pain-83f3/",
+      "source": "depop",
+      "sourceUrl": "https://www.depop.com/products/trauaacc-trauma-cc-built-from-pain-83f3/",
+      "sold": false,
+      "soldDisplay": "show",
+      "published": true,
+      "featured": false,
+      "ownerConfirmed": true,
+      "stockQuantity": 1,
+      "sku": "BFP-TEE-001"
     }
   ],
   "payments": {
