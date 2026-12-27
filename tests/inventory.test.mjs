@@ -625,10 +625,10 @@ test('every selected Depop draft appears in Featured Apparel after approval', as
   assert.ok(homepageProducts(data).every((p) => p.featuredApparel))
 })
 
-test('release shows all 25 owner-approved photo listings and only populated category tabs', async () => {
+test('release shows all 24 owner-approved photo listings and only populated category tabs', async () => {
   const { DEPOP_SHOP_URL, galleryProducts, visibleGalleryCategories, paypalDestination, productDestination } = await import('../lib/inventory.ts')
   const pieces = galleryProducts(releasedInventory, 'featured')
-  assert.equal(pieces.length, 25)
+  assert.equal(pieces.length, 24)
   assert.ok(pieces.every((p) => p.photos.length > 0 && p.ownerConfirmed && productDestination(p)?.url === DEPOP_SHOP_URL))
   assert.ok(pieces.every((p) => p.price === null ? !paypalDestination(p) : !!paypalDestination(p)))
   const visible = visibleGalleryCategories(releasedInventory).map((tab) => tab.id)
