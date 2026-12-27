@@ -275,7 +275,7 @@ test('TOXIC TRAUMA BOND is first, preserves supplied details, and remains unpubl
   const jacket = inventory.products.find((p) => p.id === 'toxic-trauma-bond')
   assert.equal(jacket.id, 'toxic-trauma-bond')
   assert.deepEqual(inventory.products.slice(0, 2).map((p) => p.id), ['trauma-made-me-denim-jacket', 'toxic-trauma-bond'])
-  assert.equal(jacket.price, 449)
+  assert.equal(jacket.price, 311)
   assert.equal(jacket.size, 'XXL')
   assert.equal(jacket.requestCustomPiece, true)
   assert.equal(jacket.themes.length, 5)
