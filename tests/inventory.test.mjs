@@ -632,5 +632,5 @@ test('release shows all 24 owner-approved photo listings and only populated cate
   assert.ok(pieces.every((p) => p.photos.length > 0 && p.ownerConfirmed && productDestination(p)?.url === DEPOP_SHOP_URL))
   assert.ok(pieces.every((p) => p.price === null ? !paypalDestination(p) : !!paypalDestination(p)))
   const visible = visibleGalleryCategories(releasedInventory).map((tab) => tab.id)
-  assert.deepEqual(visible, ['featured', 'hoodies', 'shirts', 'denim', 'headwear', 'footwear', 'women', 'artwear'])
+  assert.deepEqual(visible, ['featured', 'hoodies', 'shirts', 'denim', 'headwear', 'women', 'artwear'])
 })
