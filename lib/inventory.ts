@@ -31,6 +31,7 @@ export type Product = {
   payhipUrl: string
   depopUrl?: string
   paypalUrl?: string
+  freeShipping?: boolean
   orderType?: 'ready-made' | 'custom'
   productType?: string
   subtitle?: string

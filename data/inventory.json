@@ -1623,7 +1623,8 @@
       "purchaseUrl": "",
       "payhipUrl": "",
       "depopUrl": "https://www.depop.com/traumacc/",
-      "paypalUrl": "https://paypal.me/NathanialBearsley",
+      "paypalUrl": "https://www.paypal.com/ncp/payment/5Y9RJLXKVDJHC",
+      "freeShipping": true,
       "source": "manual",
       "sourceUrl": "",
       "sold": false,
@@ -1687,7 +1688,8 @@
       "homepageCollection": true,
       "stockQuantity": 1,
       "sku": "SFS-ZIP-001",
-      "paypalUrl": "https://paypal.me/NathanialBearsley"
+      "paypalUrl": "https://www.paypal.com/ncp/payment/CG29RS6DZ2NTC",
+      "freeShipping": true
     }
   ],
   "payments": {

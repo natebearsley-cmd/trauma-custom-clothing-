@@ -148,6 +148,7 @@ export function ProductCard({
             </span>
           </a>
         ) : null}
+        {buyNow && product.freeShipping && <p className="text-center text-sm text-muted-foreground">Free shipping included</p>}
         {paypalUrl && !buyNow && (
           <a href={`/checkout/${product.id}`}
             className="inline-flex min-h-12 items-center justify-center gap-2 border border-input px-4 py-3 text-sm font-semibold hover:border-accent">
