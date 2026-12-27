@@ -31,7 +31,6 @@ const oneOfOneIds = [
   'toxic-trauma-bond',
   'trauma-made-me-denim-jacket',
   'trauma-black-quilted-graphic-jacket',
-  'adidas-nizza-rf-purple-chain-custom',
 ]
 
 function Shelf({ id, title, description, products, href }: { id: string; title: string; description?: string; products: Product[]; href?: string }) {
