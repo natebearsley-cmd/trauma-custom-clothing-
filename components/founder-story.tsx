@@ -67,12 +67,23 @@ export function FounderStory() {
               payments are handled on Payhip.
             </p>
             <a
+              href="https://payhip.com/b/oB7tZ"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="mt-6 block border-2 border-accent bg-background p-4 hover:bg-card"
+            >
+              <span className="text-xs font-semibold uppercase tracking-[0.25em] text-accent">Free download</span>
+              <span className="mt-1 block font-display text-2xl uppercase">Get the first 7 days free</span>
+              <span className="mt-1 block text-sm text-muted-foreground">Start 30 Days of Rebuilding today. A free 7-day PDF, yours to print and keep.</span>
+              <span className="sr-only"> (opens in new tab)</span>
+            </a>
+            <a
               href="https://payhip.com/b/FL5sw"
               target="_blank"
               rel="noopener noreferrer"
-              className="mt-6 block border border-border p-4 hover:border-accent"
+              className="mt-4 block border border-border p-4 hover:border-accent"
             >
-              <span className="text-xs font-semibold uppercase tracking-[0.25em] text-accent">Start here</span>
+              <span className="text-xs font-semibold uppercase tracking-[0.25em] text-accent">Full journal</span>
               <span className="mt-1 block font-display text-2xl uppercase">30 Days of Rebuilding</span>
               <span className="mt-1 block text-sm text-muted-foreground">A raw guided journal: one hard question, one action, every day for 30 days.</span>
               <span className="sr-only"> (opens in new tab)</span>
