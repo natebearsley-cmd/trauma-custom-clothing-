@@ -23,6 +23,7 @@ export const metadata: Metadata = {
   metadataBase: siteUrl,
   verification: { google: process.env.GOOGLE_SITE_VERIFICATION?.trim() || undefined },
   applicationName: STORE_NAME,
+  appleWebApp: { capable: true, title: 'TRAUMA CC', statusBarStyle: 'black' },
   twitter: {
     card: 'summary_large_image',
     title: PUBLIC_PAGE_SEO['/'].title,
@@ -42,7 +43,7 @@ export const metadata: Metadata = {
     icon: [
       { url: '/icon-light-32x32.png', media: '(prefers-color-scheme: light)' },
       { url: '/icon-dark-32x32.png', media: '(prefers-color-scheme: dark)' },
-      { url: '/icon.svg', type: 'image/svg+xml' },
+      { url: '/icon-192.png', sizes: '192x192', type: 'image/png' },
     ],
     apple: '/apple-icon.png',
   },
