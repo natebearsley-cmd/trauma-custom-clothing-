@@ -13,6 +13,7 @@ const NAV = [
   { label: 'Apparel', href: '/collections?category=apparel&availability=available', external: false },
   { label: 'Books & Digital', href: '/#books-digital', external: false },
   { label: 'Custom', href: '/#custom', external: false },
+  { label: 'Print Shop', href: '/#print-shop', external: false },
   { label: 'Contact', href: '/contact', external: false },
 ]
 

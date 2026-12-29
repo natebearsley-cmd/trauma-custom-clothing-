@@ -9,6 +9,7 @@ import { FeaturedPieces } from '@/components/featured-pieces'
 import { CustomInquiry } from '@/components/custom-inquiry'
 import { InsiderPlacement } from '@/components/insider-placement'
 import { DigitalShop } from '@/components/digital-shop'
+import { PrintShop } from '@/components/print-shop'
 import { SiteFooter } from '@/components/site-footer'
 
 import { StructuredData } from '@/components/structured-data'
@@ -46,6 +47,7 @@ export default function Page() {
             ? process.env.CUSTOM_ORDER_FORM_ACTION : null}
           customProducts={storefrontProducts(inventory).filter(isApparel).map(({ id, name }) => ({ id, name }))}
         />
+        <PrintShop />
         <DigitalShop />
       </main>
       <SiteFooter />
